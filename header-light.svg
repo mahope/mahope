@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
+  <title id="t">Mads Holst Jensen. Technical partner for web, AI and operations. Odense, Denmark.</title>
+  <rect width="1200" height="300" fill="#f5f3ee"/>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#15181c">
+    <text x="64" y="138" font-size="68" letter-spacing="-1">Mads Holst Jensen</text>
+  </g>
+  <rect x="66" y="166" width="72" height="4" fill="#8f6a09"/>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#41454c">
+    <text x="64" y="212" font-size="28">Technical partner for web, AI and operations</text>
+    <text x="64" y="250" font-size="22" fill="#62666e">Odense, Denmark. Building websites since 2006.</text>
+  </g>
+</svg>
