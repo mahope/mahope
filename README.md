@@ -60,7 +60,7 @@ Pull requests and issues are welcome in all of them.
 
 ## Away from the keyboard
 
-Married to Tea, father of three, and a scout leader in Solaris. I climb boulders to clear my head and print too many things on my 3D printer.
+Married to Tea, father of three, and a scout leader in Solaris. I print too many things on my 3D printer and like being outdoors with the family.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahope/mahope/output/github-contribution-grid-snake-dark.svg" />
